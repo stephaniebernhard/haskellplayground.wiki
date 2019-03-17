@@ -36,6 +36,15 @@ f :: Fractional a => a -> a -> Maybe a
 f x y = case y of
     0 -> Nothing
     _ -> Just (x / y)
+
+data Either a b
+    = Left a - - F e h l e r m i t I n f o r m a t i o n a
+    | Right b - - D a s g u t e R e s u l t a t
+
+data Result a b c =
+    = Success a
+    | XError b
+    | YError c
 ```
 
 
