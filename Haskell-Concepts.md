@@ -1,11 +1,28 @@
-# Currying and Uncurrying
-```haskell
-curry f a1 .. an = f (a1,..,an)
-uncurry f (a1,..,an) = f a1 .. an
-```
 
-# Reine Funktionen
+
+# Funktionen
+## Reine Funktionen
 ```haskell
 f :: Integer -> Integer
 f x = 3 * x
 ```
+## Mehrstellige Funktionen
+```haskell
+(a1 ,.., an) -> b
+
+max1 :: (Int , Int) -> Int
+max1 (x, y) = if x > y then x else y
+
+max2 :: Int -> Int -> Int
+max2 x y = if x > y then x else y
+```
+### Currying and Uncurrying
+```haskell
+curry f a1 .. an = f (a1,..,an)
+myCurry :: ((a,b) -> c) -> a -> b -> c
+myCurry f x y = f (x ,y)
+
+uncurry f (a1,..,an) = f a1 .. an
+```
+
+
