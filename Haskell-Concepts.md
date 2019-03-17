@@ -1,5 +1,3 @@
-
-
 # Funktionen
 ## Reine Funktionen
 ```haskell
@@ -23,6 +21,12 @@ myCurry :: ((a,b) -> c) -> a -> b -> c
 myCurry f x y = f (x ,y)
 
 uncurry f (a1,..,an) = f a1 .. an
+```
+Partielle Anwendung bedeutet eine curried Funktion nicht erschöpfend
+mit Argumenten zu versehen:
+```haskell
+plus4 :: Num a => a -> a
+plus4 = (+) 4
 ```
 
 
