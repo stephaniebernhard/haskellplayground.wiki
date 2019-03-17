@@ -28,5 +28,14 @@ mit Argumenten zu versehen:
 plus4 :: Num a => a -> a
 plus4 = (+) 4
 ```
+## Optionale/Partielle Rückgabewerte
+```haskell
+data Maybe a = Just a | Nothing
+
+f :: Fractional a => a -> a -> Maybe a
+f x y = case y of
+    0 -> Nothing
+    _ -> Just (x / y)
+```
 
 
